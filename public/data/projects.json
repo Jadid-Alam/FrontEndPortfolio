@@ -107,14 +107,14 @@
       "/images/icons/javascript.svg",
       "/images/icons/rust.svg"
     ],
-    "description": "My personal portfolio website built with React 19, Vite, Material UI, Framer Motion, and Tailwind CSS, featuring dark mode, a multiplayer mini-game, and a hidden trading dashboard.",
+    "description": "My personal portfolio website built with React 19, Vite, Material UI, Framer Motion, and Tailwind CSS, featuring dark mode and a multiplayer mini-game.",
     "detailImage": {
       "src": "/images/photos/portfolioImage.PNG",
       "alt": "Portfolio Image",
       "caption": "Portfolio Page Image"
     },
     "paragraphs": [
-      "This portfolio showcases my work with a modern UI featuring animated transitions, dark/light mode, and content loaded from JSON data files. The site includes a hidden trading dashboard with live chart visualisation and a multiplayer word scramble mini-game powered by a Rust WebSocket backend.",
+      "This portfolio showcases my work with a modern UI featuring animated transitions, dark/light mode, and content loaded from JSON data files. The site includes a multiplayer word scramble mini-game powered by a Rust WebSocket backend.",
       "Built with React 19 and Vite for fast builds, styled with Material UI and Tailwind CSS, and deployed to a self-hosted VPS via rsync. The site has attracted 50+ visitors and serves as a professional showcase of my technical range."
     ]
   },

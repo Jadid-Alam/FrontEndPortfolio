@@ -8,7 +8,6 @@ Personal portfolio website showcasing projects, skills, and experience. Built wi
 - **Experience Timeline** — animated timeline of professional roles
 - **Dark / Light Mode** — persisted across the session
 - **Scramble Mini-Game** — real-time multiplayer word scramble over WebSockets
-- **Trading Dashboard** — hidden analytics dashboard (password-gated)
 
 ## Technology Stack
 - **Frontend:** React 19, Vite 6, Material-UI, Framer Motion, Tailwind CSS
@@ -54,10 +53,9 @@ src/
     Experience.jsx      ← loads from public/data/experiences.json
     ContactMe.jsx
     Scrabble.jsx
-    TradingDashboard.jsx
   Components/
     TopPanel.jsx
-    FooterPanel.jsx     ← hidden nav buttons in copyright row
+    FooterPanel.jsx
     ProjectButton.jsx
     ExperienceSection.jsx
     BackgroundEffect.jsx
