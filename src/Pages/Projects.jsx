@@ -12,14 +12,9 @@ const Projects = ({ darkMode }) => {
   const [projectsData, setProjectsData] = useState([]);
 
   useEffect(() => {
-    const stored = localStorage.getItem('portfolio_admin_projects');
-    if (stored) {
-      setProjectsData(JSON.parse(stored));
-    } else {
-      fetch('/data/projects.json')
-        .then((r) => r.json())
-        .then(setProjectsData);
-    }
+    fetch('/data/projects.json')
+      .then((r) => r.json())
+      .then(setProjectsData);
   }, []);
 
   if (!projectsData.length) return null;

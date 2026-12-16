@@ -11,14 +11,9 @@ const Experience = ({ darkMode }) => {
   const [experiencesData, setExperiencesData] = useState([]);
 
   useEffect(() => {
-    const stored = localStorage.getItem('portfolio_admin_experiences');
-    if (stored) {
-      setExperiencesData(JSON.parse(stored));
-    } else {
-      fetch('/data/experiences.json')
-        .then((r) => r.json())
-        .then(setExperiencesData);
-    }
+    fetch('/data/experiences.json')
+      .then((r) => r.json())
+      .then(setExperiencesData);
   }, []);
 
   if (!experiencesData.length) return null;
